@@ -13,6 +13,14 @@ Claude Code と Codex で使用する個人的なカスタムスキル集です�
 | [create-issues](skills/create-issues/SKILL.md) | `/create-issues` | `$create-issues` | 指示されたタスクからGitHub Issuesを作成する |
 | [sentry-issues](skills/sentry-issues/SKILL.md) | `/sentry-issues` | `$sentry-issues` | Sentry CLIでプロジェクトのエラー情報を取得・分析する |
 
+## ドキュメント
+
+スキルにしていない手順は `docs/` に置きます。
+
+| ドキュメント | 内容 |
+| -------- | ------ |
+| [talk-to-codex-session](docs/talk-to-codex-session.md) | Claude Code から Codex の生きているセッションへメッセージを送り、返事を読む |
+
 ## 他のリポジトリでの使い方
 
 ### インストール
